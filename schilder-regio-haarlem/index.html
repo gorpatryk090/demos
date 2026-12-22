@@ -1,0 +1,141 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schilder Regio Haarlem — onderhoudsschilder in Haarlem en omgeving</title>
+<meta name="description" content="Onderhoudsschilder in Haarlem: trappen en houtwerk lakken, binnen- en buitenschilderwerk, wanden en plafonds. Bel of app 06 1119 1300.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F3EC;--ink:#1E1D1B;--green:#1D322B;--acc:#B5633B;--line:#E2DDD2;--mut:#5f5b53}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.65 "DM Sans",system-ui,sans-serif}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1.08}
+header{border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:76px}
+.logo{font-family:Fraunces,serif;font-size:21px;text-decoration:none}
+.logo span{color:var(--acc);font-style:italic}
+.nav nav a{text-decoration:none;margin-left:28px;font-size:15px;color:var(--mut)}
+.nav nav a:hover{color:var(--ink)}
+.nav .tel{color:var(--ink);font-weight:600;border-bottom:1px solid var(--acc)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:end;padding-top:72px;padding-bottom:80px}
+.kick{font-size:14px;color:var(--acc);letter-spacing:.04em;margin-bottom:22px}
+.hero h1{font-size:clamp(44px,6vw,84px)}
+.hero h1 em{color:var(--green)}
+.hero p.lead{max-width:30em;margin:28px 0 36px;color:var(--mut);font-size:19px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 26px;text-decoration:none;font-weight:600;font-size:16px;border:1px solid var(--green)}
+.btn.p{background:var(--green);color:var(--bg)}
+.btn.p:hover{background:#13231e}
+.btn.s:hover{background:#ece7dc}
+.hero-img{position:relative;height:620px}
+.hero-img figcaption{position:absolute;left:-1px;bottom:-1px;background:var(--bg);padding:12px 18px 0 0;font-size:13px;color:var(--mut)}
+.facts{display:flex;gap:48px;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+.facts b{display:block;font-family:Fraunces,serif;font-weight:500;font-size:22px;color:var(--ink)}
+section{padding:96px 0;border-top:1px solid var(--line)}
+.sh{display:grid;grid-template-columns:1fr 2fr;gap:56px;margin-bottom:56px}
+.sh h2{font-size:clamp(34px,4vw,52px)}
+.sh p{color:var(--mut);max-width:36em;align-self:end}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:0 72px}
+.svc article{padding:30px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr;gap:8px}
+.svc h3{font-size:26px}
+.svc p{color:var(--mut)}
+.stairs{display:grid;grid-template-columns:1.3fr 1fr;background:var(--green);color:var(--bg)}
+.stairs .im{min-height:560px}
+.stairs .tx{padding:72px 64px;align-self:center}
+.stairs h2{font-size:clamp(34px,4vw,50px);margin-bottom:24px}
+.stairs p{color:#cfd6cf;margin-bottom:18px}
+.stairs ul{list-style:none;margin:28px 0 0;border-top:1px solid #3a4f47}
+.stairs li{padding:12px 0;border-bottom:1px solid #3a4f47}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.gal figure{margin:0}
+.gal .a{grid-column:span 4;height:460px}.gal .b{grid-column:span 2;height:460px}
+.gal .c{grid-column:span 2;height:340px}.gal .d{grid-column:span 2;height:340px}.gal .e{grid-column:span 2;height:340px}
+.gal figure div{height:calc(100% - 34px)}
+.gal figcaption{font-size:13px;color:var(--mut);padding-top:10px}
+.note{font-size:14px;color:var(--mut);margin-top:28px;font-style:italic}
+.area{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.area h2{font-size:clamp(34px,4vw,50px);margin-bottom:22px}
+.area p{color:var(--mut)}
+.places{columns:2;font-family:Fraunces,serif;font-size:28px;line-height:1.6}
+.places span{display:block;border-bottom:1px solid var(--line)}
+.contact{background:#EFEAE0}
+.cg{display:grid;grid-template-columns:1fr 1.15fr;gap:72px}
+.cg h2{font-size:clamp(36px,4.5vw,58px);margin-bottom:22px}
+.cg .big{font-family:Fraunces,serif;font-size:36px;text-decoration:none;display:inline-block;margin:26px 0 8px;border-bottom:2px solid var(--acc)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{font-size:14px;color:var(--mut);display:flex;flex-direction:column;gap:6px}
+label.f{grid-column:1/-1}
+input,select,textarea{font:inherit;background:var(--bg);border:1px solid #d3ccbd;padding:13px 14px;color:var(--ink);border-radius:0}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-offset:-1px}
+button{grid-column:1/-1;justify-self:start;cursor:pointer;font:inherit;font-weight:600;padding:15px 28px;background:var(--acc);color:#fff;border:0}
+button:hover{background:#9c5230}
+#ok{display:none;grid-column:1/-1;padding:18px;border-left:3px solid var(--green);background:var(--bg)}
+footer{padding:36px 0;font-size:14px;color:var(--mut)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.wa{position:fixed;right:20px;bottom:20px;background:var(--green);color:var(--bg);text-decoration:none;padding:12px 18px;font-weight:600;font-size:15px;display:none}
+@media(max-width:900px){
+.wrap{padding:0 20px}.nav nav a:not(.tel){display:none}
+.hero{grid-template-columns:1fr;gap:36px;padding-top:40px;padding-bottom:56px}.hero-img{height:380px}
+.facts{gap:18px;flex-wrap:wrap}.facts div{flex:1 1 40%}
+section{padding:64px 0}.sh,.svc,.area,.cg{grid-template-columns:1fr;gap:20px}
+.svc article{grid-template-columns:1fr;gap:6px}
+.stairs{grid-template-columns:1fr}.stairs .im{min-height:320px}.stairs .tx{padding:44px 20px}
+.gal{grid-template-columns:1fr 1fr;gap:12px}.gal .a{grid-column:1/-1;height:300px}.gal .b,.gal .c,.gal .d,.gal .e{grid-column:span 1;height:230px}
+.places{font-size:22px}form{grid-template-columns:1fr}
+.wa{display:block}
+}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#">Schilder <span>Regio</span> Haarlem</a>
+<nav><a href="#diensten">Diensten</a><a href="#werk">Werk</a><a href="#werkgebied">Werkgebied</a><a href="#offerte">Offerte</a><a class="tel" href="tel:+31611191300">06 1119 1300</a></nav></div></header>
+<main>
+<div class="wrap hero">
+<div><p class="kick">Onderhoudsschilder · Haarlem en omgeving</p>
+<h1>Strak geschilderd, <em>netjes</em> opgeleverd.</h1>
+<p class="lead">Van een versleten trap tot complete kozijnen aan de buitenkant. Ik schilder binnen en buiten, met goede verf, zorgvuldig voorwerk en een opgeruimde werkplek aan het eind van de dag.</p>
+<div class="btns"><a class="btn p" href="https://wa.me/31611191300?text=Hallo%2C%20ik%20wil%20graag%20een%20offerte%20voor%20schilderwerk.">App voor een offerte</a><a class="btn s" href="tel:+31611191300">Bel 06 1119 1300</a></div>
+<div class="facts"><div><b>Binnen &amp; buiten</b>schilderwerk</div><div><b>Trappen</b>lakken &amp; opknappen</div><div><b>Vrijblijvend</b>advies aan huis</div></div>
+</div>
+<figure class="hero-img"><img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=1600&q=80&auto=format&fit=crop" alt="Woonkamer met diepgroen geschilderde wand"><figcaption>Sfeerimpressie — wand in diep groen, mat afgewerkt</figcaption></figure>
+</div>
+<section id="diensten"><div class="wrap">
+<div class="sh"><h2>Wat ik voor u schilder</h2><p>Geen standaardpakketten. Ik kom kijken, bespreek wat er nodig is en u krijgt een duidelijke prijs vooraf.</p></div>
+<div class="svc">
+<article><h3>Trappen &amp; houtwerk</h3><p>Trappen schuren en lakken, leuningen, deuren, kozijnen en plinten. Slijtvaste lak die er jaren mooi uit blijft zien.</p></article>
+<article><h3>Binnenschilderwerk</h3><p>Wanden en plafonds strak in de verf, ook in bewoonde huizen. Meubels afgedekt, vloeren beschermd.</p></article>
+<article><h3>Buitenschilderwerk</h3><p>Kozijnen, boeidelen, deuren en gevels. Rot herstellen, goed grondwerk en verf die tegen het kustklimaat kan.</p></article>
+<article><h3>Onderhoud &amp; advies</h3><p>Hulp bij kleurkeuze en een realistisch onderhoudsplan, zodat uw schilderwerk niet onnodig vroeg weer aan de beurt is.</p></article>
+</div></div></section>
+<div class="stairs"><div class="im"><img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=1600&q=80&auto=format&fit=crop" alt="Houten trap in licht interieur"></div>
+<div class="tx"><h2>Een trap die weer als nieuw voelt</h2><p>De trap is het meest gebruikte meubelstuk in huis. Krassen, afgesleten treden en vergeelde lak zie je elke dag.</p><p>Ik schuur alles goed op, vul beschadigingen en werk af met een sterke traplak in de kleur die bij uw interieur past.</p>
+<ul><li>Opschuren, plamuren en gronden</li><li>Treden, stootborden en leuning</li><li>Meestal binnen enkele dagen klaar</li></ul></div></div>
+<section id="werk"><div class="wrap">
+<div class="sh"><h2>Uit de werkplaats</h2><p>Een greep uit het soort werk dat ik doe — van grachtenpand tot jaren-dertigwoning.</p></div>
+<div class="gal">
+<figure class="a"><div><img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?w=1600&q=80&auto=format&fit=crop" alt="Historische gevels aan het water"></div><figcaption>Buitenwerk aan karakteristieke panden</figcaption></figure>
+<figure class="b"><div><img src="https://images.unsplash.com/photo-1574359411659-15573a27fd0c?w=1600&q=80&auto=format&fit=crop" alt="Schilders aan het werk op een gevel"></div><figcaption>Gevel en kozijnen in de steigers</figcaption></figure>
+<figure class="c"><div><img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=1600&q=80&auto=format&fit=crop" alt="Verfroller op een wand"></div><figcaption>Wanden strak in twee lagen</figcaption></figure>
+<figure class="d"><div><img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=1600&q=80&auto=format&fit=crop" alt="Lichte eetkamer met houten vloer"></div><figcaption>Lichte woonruimte, plafond en lijstwerk</figcaption></figure>
+<figure class="e"><div><img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=1600&q=80&auto=format&fit=crop" alt="Rustige woonkamer"></div><figcaption>Rustige tinten in de woonkamer</figcaption></figure>
+</div>
+<p class="note">Sfeerimpressies — hier komen uw eigen foto's van trappen en projecten.</p>
+</div></section>
+<section id="werkgebied"><div class="wrap area">
+<div><h2>Werkgebied Haarlem &amp; Kennemerland</h2><p>Ik werk vanuit Haarlem en ben snel ter plaatse in de omliggende dorpen. Woont u net buiten deze lijst? Stuur gerust een berichtje, vaak is het geen probleem.</p></div>
+<div class="places"><span>Haarlem</span><span>Bloemendaal</span><span>Heemstede</span><span>Santpoort</span><span>Zandvoort</span><span>Velserbroek</span></div>
+</div></section>
+<section class="contact" id="offerte"><div class="wrap cg">
+<div><h2>Even overleggen?</h2><p>Stuur een appje met een paar foto's van de klus, dan krijgt u snel een eerste inschatting. Liever bellen kan natuurlijk ook.</p>
+<a class="big" href="https://wa.me/31611191300">06 1119 1300</a><p style="font-size:14px;color:var(--mut)">WhatsApp of bellen · <a href="https://www.facebook.com/schilderregiohaarlem/">Facebook</a></p></div>
+<form id="f" onsubmit="event.preventDefault();this.querySelectorAll('label,button').forEach(e=>e.style.display='none');document.getElementById('ok').style.display='block'">
+<label>Naam<input required name="naam"></label><label>Telefoon<input required name="tel" type="tel"></label>
+<label>Plaats<input name="plaats" placeholder="Bijv. Heemstede"></label>
+<label>Soort klus<select name="klus"><option>Trap lakken</option><option>Binnenschilderwerk</option><option>Buitenschilderwerk</option><option>Onderhoud / advies</option><option>Anders</option></select></label>
+<label class="f">Omschrijving<textarea name="msg" rows="4" placeholder="Wat moet er geschilderd worden?"></textarea></label>
+<button>Offerte aanvragen</button>
+<div id="ok"><b>Bedankt voor uw aanvraag.</b><br>Ik neem zo snel mogelijk contact met u op, meestal dezelfde dag.</div>
+</form></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Schilder Regio Haarlem</span><span>Onderhoudsschilder in Haarlem en omgeving · <a href="tel:+31611191300">06 1119 1300</a></span></div></footer>
+<a class="wa" href="https://wa.me/31611191300">App ons</a>
+</body></html>
