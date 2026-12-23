@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PoetsProf Zwolle | Car detailing, poetsen &amp; glascoating</title>
+<meta name="description" content="PoetsProf Zwolle: poetsen, reinigen, lakcorrectie, glascoating, spot repair en velgreparatie aan de Ceintuurbaan in Zwolle. BOVAG-lid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F6F3; --ink:#141619; --steel:#6F7278; --line:#D9D6CF; --accent:#7C6A55; --accent-d:#5E4F3E;
+  --serif:"Newsreader",Georgia,serif; --sans:"Libre Franklin",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:300;margin:0;letter-spacing:-.01em}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+.demo-note{background:var(--ink);color:#cfcbc3;font-size:12.5px;letter-spacing:.02em;text-align:center;padding:7px 16px}
+.demo-note b{color:#fff;font-weight:500}
+
+/* header */
+header.site{position:sticky;top:0;z-index:40;background:rgba(247,246,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{font-family:var(--serif);font-size:26px;letter-spacing:.02em;text-decoration:none;display:flex;align-items:baseline;gap:8px}
+.logo span{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--steel)}
+.nav ul{display:flex;gap:34px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:14px;color:#2b2e33}
+.nav ul a:hover{color:var(--accent-d)}
+.nav-right{display:flex;align-items:center;gap:22px}
+.nav-tel{font-size:14px;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:14px 26px;font:500 14px/1 var(--sans);letter-spacing:.03em;cursor:pointer;text-decoration:none;border-radius:2px;transition:background .2s,color .2s}
+.btn:hover{background:var(--accent-d);border-color:var(--accent-d)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--ink);border-color:#fff}
+.btn.sm{padding:11px 18px;font-size:13px}
+.burger{display:none;background:none;border:0;font:500 14px var(--sans);cursor:pointer}
+
+/* hero */
+.hero{padding:72px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:end}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent-d);margin:0 0 26px}
+.hero h1{font-size:clamp(46px,6.2vw,92px);line-height:.98;letter-spacing:-.025em}
+.hero h1 em{font-style:italic;color:var(--accent-d)}
+.hero p.lead{font-size:18px;color:#3c4046;max-width:500px;margin:30px 0 36px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero figure{margin:0;position:relative}
+.hero figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%}
+.hero figcaption{position:absolute;left:0;bottom:0;background:var(--paper);padding:14px 20px 0 0;font-size:12.5px;color:var(--steel);letter-spacing:.04em}
+.facts{margin-top:72px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+.facts div{padding:22px 24px 22px 0;border-right:1px solid var(--line)}
+.facts div+div{padding-left:24px}
+.facts div:last-child{border-right:0}
+.facts dt{font-family:var(--serif);font-size:30px;font-weight:300;line-height:1.1}
+.facts dd{margin:6px 0 0;font-size:13.5px;color:var(--steel)}
+
+/* sections */
+section{padding:120px 0}
+.sec-head{display:grid;grid-template-columns:220px 1fr;gap:40px;margin-bottom:64px}
+.sec-head .k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--steel);padding-top:14px;border-top:1px solid var(--ink)}
+.sec-head h2{font-size:clamp(36px,4.4vw,62px);line-height:1.02}
+.sec-head p{max-width:560px;color:#3c4046;font-size:17px;margin:22px 0 0}
+
+/* about */
+.about{background:#EFEDE8}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.about-grid img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.about h2{font-size:clamp(34px,4vw,56px);line-height:1.04;margin-bottom:26px}
+.about p{color:#3c4046;font-size:17px}
+.about .sig{margin-top:30px;padding-top:22px;border-top:1px solid var(--line);font-size:14px;color:var(--steel)}
+
+/* packages */
+.packs{border-top:1px solid var(--ink)}
+.pack{display:grid;grid-template-columns:220px 1.1fr 1.4fr 150px 170px;gap:28px;align-items:start;padding:34px 0;border-bottom:1px solid var(--line)}
+.pack .name{font-family:var(--serif);font-size:30px;font-weight:400;line-height:1}
+.pack .name small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-d);margin-top:10px}
+.pack .sub{font-family:var(--serif);font-style:italic;font-size:21px;color:#2b2e33}
+.pack ul{margin:0;padding:0;list-style:none;columns:2;column-gap:24px;font-size:14.5px;color:#3c4046}
+.pack li{padding:3px 0 3px 14px;position:relative;break-inside:avoid}
+.pack li:before{content:"";position:absolute;left:0;top:13px;width:6px;height:1px;background:var(--accent)}
+.pack .price{font-family:var(--serif);font-size:34px;text-align:right;line-height:1}
+.pack .price small{font-family:var(--sans);font-size:12px;color:var(--steel);display:block;margin-top:6px}
+.pack .act{text-align:right}
+.linkbtn{background:none;border:0;border-bottom:1px solid var(--ink);padding:0 0 2px;font:500 14px var(--sans);cursor:pointer;color:var(--ink)}
+.linkbtn:hover{color:var(--accent-d);border-color:var(--accent-d)}
+.packnote{font-size:13.5px;color:var(--steel);margin-top:22px}
+
+/* services + damage */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:80px}
+.svc{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.svc li{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:24px}
+.svc li span{font-family:var(--sans);font-size:13.5px;color:var(--steel);align-self:center;text-align:right}
+.damage{background:var(--ink);color:#fff}
+.damage .sec-head .k{color:#a9a49b;border-color:#fff}
+.damage .sec-head p{color:#c9c5bd}
+.dmg{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #3a3d42}
+.dmg article{padding:36px 36px 36px 0;border-right:1px solid #3a3d42}
+.dmg article+article{padding-left:36px}
+.dmg article:last-child{border-right:0}
+.dmg h3{font-size:30px}
+.dmg p{color:#bdb9b1;font-size:15px;min-height:52px}
+.dmg .pr{font-family:var(--serif);font-size:40px;margin:18px 0 22px}
+.dmg .pr small{font-size:15px;color:#bdb9b1}
+.damage .btn{border-color:#fff;background:transparent}
+.damage .btn:hover{background:#fff;color:var(--ink)}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}
+.gal figure{margin:0}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal .stack{display:grid;gap:20px}
+.gal figcaption{font-size:12.5px;color:var(--steel);margin-top:10px;letter-spacing:.03em}
+
+/* contact */
+.contact{background:#EFEDE8}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.contact h2{font-size:clamp(36px,4.4vw,62px);line-height:1.02;margin-bottom:28px}
+.info{display:grid;grid-template-columns:150px 1fr;row-gap:18px;font-size:15.5px;border-top:1px solid var(--ink);padding-top:22px}
+.info dt{color:var(--steel)}
+.info dd{margin:0}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:5px 0}
+.hours td:last-child{text-align:right}
+footer{padding:44px 0;border-top:1px solid var(--line);font-size:13px;color:var(--steel)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* drawer */
+.overlay{position:fixed;inset:0;background:rgba(20,22,25,.45);opacity:0;pointer-events:none;transition:opacity .3s;z-index:60}
+.overlay.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(520px,100%);background:var(--paper);z-index:70;transform:translateX(100%);transition:transform .38s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(0,0,0,.12)}
+.drawer.on{transform:none}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding:22px 32px;border-bottom:1px solid var(--line)}
+.drawer header .t{font-family:var(--serif);font-size:22px}
+.drawer .x{background:none;border:0;font-size:26px;line-height:1;cursor:pointer;color:var(--ink)}
+.steps{display:flex;gap:8px;padding:18px 32px 0}
+.steps i{flex:1;height:2px;background:var(--line)}
+.steps i.on{background:var(--ink)}
+.drawer .body{padding:24px 32px 32px;overflow:auto;flex:1}
+.drawer h3{font-size:30px;margin-bottom:6px}
+.drawer .hint{color:var(--steel);font-size:14px;margin:0 0 22px}
+.choice{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);padding:16px 18px;margin-bottom:10px;cursor:pointer;font:inherit;color:inherit;border-radius:2px;transition:border-color .15s}
+.choice:hover{border-color:var(--ink)}
+.choice.sel{border-color:var(--ink);box-shadow:inset 3px 0 0 var(--accent)}
+.choice b{display:flex;justify-content:space-between;font-weight:500;font-size:16px}
+.choice b em{font-style:normal;font-family:var(--serif);font-size:19px}
+.choice span{display:block;font-size:13.5px;color:var(--steel);margin-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{border:1px solid var(--line);background:#fff;padding:9px 14px;font:400 14px var(--sans);cursor:pointer;border-radius:2px}
+.chip.sel{background:var(--ink);color:#fff;border-color:var(--ink)}
+label.f{display:block;font-size:13px;color:var(--steel);margin:14px 0 6px}
+input.f,textarea.f,select.f{width:100%;border:1px solid var(--line);background:#fff;padding:12px 14px;font:400 15px var(--sans);border-radius:2px;color:var(--ink)}
+input.f:focus,textarea.f:focus{outline:2px solid var(--accent);outline-offset:1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.drawer footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 32px;border-top:1px solid var(--line);background:var(--paper)}
+.summary{font-size:13.5px;color:var(--steel)}
+.summary b{display:block;font-family:var(--serif);font-size:24px;color:var(--ink);font-weight:400}
+.done{text-align:left;padding-top:20px}
+.done .mark{width:54px;height:54px;border:1px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.done dl{display:grid;grid-template-columns:130px 1fr;row-gap:10px;border-top:1px solid var(--line);padding-top:18px;font-size:15px;margin:24px 0}
+.done dt{color:var(--steel)}
+.done dd{margin:0}
+.err{color:#9b2c2c;font-size:13px;margin-top:10px;display:none}
+
+@media (max-width:980px){
+  .wrap{padding:0 22px}
+  .nav ul{display:none}
+  .hero-grid,.about-grid,.split,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .hero{padding-top:44px}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(2){border-right:0}
+  .facts div:nth-child(3){padding-left:0}
+  .sec-head{grid-template-columns:1fr;gap:16px;margin-bottom:40px}
+  section{padding:80px 0}
+  .pack{grid-template-columns:1fr auto;gap:14px 20px}
+  .pack .sub,.pack ul{grid-column:1/-1}
+  .pack ul{columns:1}
+  .pack .act{grid-column:1/-1;text-align:left}
+  .dmg{grid-template-columns:1fr}
+  .dmg article,.dmg article+article{padding:26px 0;border-right:0;border-bottom:1px solid #3a3d42}
+  .gal{grid-template-columns:1fr}
+  .nav-tel{display:none}
+}
+</style>
+</head>
+<body>
+<div class="demo-note">Vrijblijvend <b>conceptontwerp</b> voor PoetsProf Zwolle, gemaakt door Strony &amp; Websites. Foto's zijn sfeerbeelden.</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#">PoetsProf <span>Zwolle</span></a>
+    <ul>
+      <li><a href="#pakketten">Pakketten</a></li>
+      <li><a href="#diensten">Diensten</a></li>
+      <li><a href="#schade">Schadeherstel</a></li>
+      <li><a href="#over">Over ons</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a class="nav-tel" href="tel:0383030235">038 – 30 30 235</a>
+      <button class="btn sm" data-open>Afspraak plannen</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Car detailing · Ceintuurbaan, Zwolle · BOVAG-lid</p>
+        <h1>Uw auto weer<br>in <em>topconditie</em>,<br>tot in detail.</h1>
+        <p class="lead">Poetsen, polijsten, glascoating en interieurreiniging voor auto, boot, camper en caravan. Vakwerk waar ook merkdealers uit de regio hun voertuigen aan toevertrouwen.</p>
+        <div class="hero-cta">
+          <button class="btn" data-open>Offerte of afspraak in 30 seconden</button>
+          <a class="btn ghost" href="#pakketten">Bekijk de pakketten</a>
+        </div>
+      </div>
+      <figure>
+        <img src="img/hero.jpg" alt="Rode sportcoupé met glanzende lak" width="1800" height="2481" fetchpriority="high">
+        <figcaption>Lakcorrectie &amp; glascoating</figcaption>
+      </figure>
+    </div>
+    <dl class="facts">
+      <div><dt>BOVAG</dt><dd>Aangesloten lid, werken volgens BOVAG-voorwaarden</dd></div>
+      <div><dt>9,8</dt><dd>Klantwaardering op Kiyoh, uit 37 reviews</dd></div>
+      <div><dt>Dealers</dt><dd>Vertrouwd door vooraanstaande merkdealers uit de omgeving</dd></div>
+      <div><dt>Ma – vr</dt><dd>08:00 tot 17:00 uur geopend</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="about" id="over">
+  <div class="wrap about-grid">
+    <img src="img/wassen.jpg" alt="Detailer wast een zwarte auto met de hand" width="1600" height="1280" loading="lazy">
+    <div>
+      <p class="eyebrow">Over PoetsProf</p>
+      <h2>Optisch onderhoud, van wassen tot conserveren.</h2>
+      <p>Wij zijn een jong en dynamisch bedrijf dat zich volledig richt op het optische onderhoud van uw auto, boot, camper of caravan. Aan de buitenkant gaat het om wassen, poetsen, polijsten, coaten en conserveren. Binnen zorgen we voor een grondige reiniging en herstellen we bekleding, dashboards en cabriokappen.</p>
+      <p>Onze kracht is flexibiliteit en een breed aanbod. Van een frisse interieurbeurt tot een complete behandeling met glascoating op velgen en remklauwen.</p>
+      <div class="sig">PoetsProf Zwolle · Ceintuurbaan 34B · 8024 AA Zwolle</div>
+    </div>
+  </div>
+</section>
+
+<section id="pakketten">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="k">Poetspakketten</div>
+      <div>
+        <h2>Heldere pakketten,<br>vaste prijzen.</h2>
+        <p>U weet vooraf waar u aan toe bent. Kies een pakket en plan direct een moment in; wij bevestigen de afspraak persoonlijk.</p>
+      </div>
+    </div>
+    <div class="packs">
+      <article class="pack">
+        <div class="name">Interieur</div>
+        <div class="sub">Dieptereiniging van het gehele interieur</div>
+        <ul><li>Stofzuigen van tapijt, matten en bekleding</li><li>Uitblazen van lastig bereikbare plekken</li><li>Verzorging van leer en kunststof</li><li>Ruiten binnen en buiten streeploos</li></ul>
+        <div class="price">€145<small>per behandeling</small></div>
+        <div class="act"><button class="linkbtn" data-open data-pack="Interieur">Kies dit pakket</button></div>
+      </article>
+      <article class="pack">
+        <div class="name">Exterieur</div>
+        <div class="sub">Polijsten en verzorgen van de complete buitenkant</div>
+        <ul><li>Handwas met professionele autoshampoo</li><li>Kleien: teer, hars en vervuiling verwijderen</li><li>Polijsten voor herstel van de originele glans</li><li>Verzegelen met premium handwax</li><li>Kunststofdelen verzorgd, banden met Tyreshine</li></ul>
+        <div class="price">€239<small>per behandeling</small></div>
+        <div class="act"><button class="linkbtn" data-open data-pack="Exterieur">Kies dit pakket</button></div>
+      </article>
+      <article class="pack">
+        <div class="name">Compleet<small>Meest gekozen</small></div>
+        <div class="sub">Interieur en exterieur samen</div>
+        <ul><li>Alles uit het interieurpakket</li><li>Alles uit het exterieurpakket</li></ul>
+        <div class="price">€345<small>per behandeling</small></div>
+        <div class="act"><button class="linkbtn" data-open data-pack="Compleet">Kies dit pakket</button></div>
+      </article>
+      <article class="pack">
+        <div class="name">Ultimate</div>
+        <div class="sub">Interieur, exterieur en glascoating</div>
+        <ul><li>Alles uit het complete pakket</li><li>Glascoating beschermt tegen uv, zure regen, hars en vogelpoep</li></ul>
+        <div class="price">€939<small>per behandeling</small></div>
+        <div class="act"><button class="linkbtn" data-open data-pack="Ultimate">Kies dit pakket</button></div>
+      </article>
+      <article class="pack">
+        <div class="name">Ultimate+</div>
+        <div class="sub">Ultimate plus velgen en remklauwen</div>
+        <ul><li>Alles uit het Ultimate-pakket</li><li>Velgen gedemonteerd, gereinigd en gecoat</li><li>Remklauwen gereinigd en gecoat</li></ul>
+        <div class="price">€1.250<small>per behandeling</small></div>
+        <div class="act"><button class="linkbtn" data-open data-pack="Ultimate+">Kies dit pakket</button></div>
+      </article>
+    </div>
+    <p class="packnote">Prijzen zoals vermeld op poetsprofzwolle.nl. Voor grotere voertuigen, boten en bedrijfswagens maken we graag een prijs op maat.</p>
+  </div>
+</section>
+
+<section id="diensten" style="padding-top:0">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Diensten</p>
+      <h2 style="font-size:clamp(34px,4vw,54px);line-height:1.04;margin-bottom:34px">Alles voor het uiterlijk van uw voertuig.</h2>
+      <ul class="svc">
+        <li>Poetsen <span>Glans terug, lichte krasjes weg</span></li>
+        <li>Reinigen &amp; wassen <span>Interieur en exterieur</span></li>
+        <li>Lakcorrectie <span>Polijsten in meerdere stappen</span></li>
+        <li>Glascoating <span>Langdurige bescherming van de lak</span></li>
+        <li>Velgen reparatie <span>Beschadigde velgen vakkundig hersteld</span></li>
+        <li>Spot repair <span>Kleine lakschade plaatselijk hersteld</span></li>
+        <li>Uitdeuken zonder spuiten <span>Deuken weg zonder overspuiten</span></li>
+        <li>Bekleding reparatie <span>Inclusief dashboard en cabriokap</span></li>
+        <li>Boot exterieur <span>Ook campers en caravans</span></li>
+      </ul>
+    </div>
+    <div class="gal" style="grid-template-columns:1fr">
+      <figure><img src="img/coating.jpg" alt="Coating wordt met de hand op de lak aangebracht" loading="lazy"><figcaption>Glascoating: een microscopisch dunne beschermlaag op de lak</figcaption></figure>
+      <figure><img src="img/interieur.jpg" alt="Verzorgd auto-interieur" loading="lazy"><figcaption>Interieur: dieptereiniging en verzorging van leer en kunststof</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="damage" id="schade">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="k">Schadepakketten</div>
+      <div>
+        <h2>Kleine schade,<br>groot verschil.</h2>
+        <p>Schadeherstel is maatwerk. Kom langs voor een prijsopgave; de bedragen hieronder zijn een startpunt.</p>
+      </div>
+    </div>
+    <div class="dmg">
+      <article>
+        <h3>Deuken</h3>
+        <p>Zonder te spuiten geen deuk meer te bekennen.</p>
+        <div class="pr"><small>vanaf </small>€150</div>
+        <button class="btn sm" data-open data-pack="Uitdeuken">Afspraak maken</button>
+      </article>
+      <article>
+        <h3>Velgen</h3>
+        <p>Uw beschadigde velg vakkundig gerepareerd.</p>
+        <div class="pr"><small>vanaf </small>€215</div>
+        <button class="btn sm" data-open data-pack="Velgreparatie">Afspraak maken</button>
+      </article>
+      <article>
+        <h3>Spot repair</h3>
+        <p>Wanneer de lakschade aan uw auto iets groter is.</p>
+        <div class="pr"><small>vanaf </small>€265</div>
+        <button class="btn sm" data-open data-pack="Spot repair">Afspraak maken</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Ook uw voertuig<br>laten verwennen?</h2>
+      <p style="color:#3c4046;font-size:17px;max-width:440px">Plan online een afspraak in 30 seconden, of bel ons direct. We nemen uw aanvraag persoonlijk door en bevestigen het moment.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px">
+        <button class="btn" data-open>Afspraak plannen</button>
+        <a class="btn ghost" href="tel:0383030235">Bel 038 – 30 30 235</a>
+      </div>
+    </div>
+    <dl class="info">
+      <dt>Adres</dt><dd>PoetsProf Zwolle<br>Ceintuurbaan 34B<br>8024 AA Zwolle</dd>
+      <dt>Telefoon</dt><dd><a href="tel:0383030235">038 – 30 30 235</a></dd>
+      <dt>E-mail</dt><dd><a href="mailto:info@poetsprofzwolle.nl">info@poetsprofzwolle.nl</a></dd>
+      <dt>Openingstijden</dt><dd><table class="hours"><tr><td>Maandag t/m vrijdag</td><td>08:00 – 17:00</td></tr><tr><td>Zaterdag &amp; zondag</td><td>Gesloten</td></tr></table></dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© PoetsProf Zwolle · Ceintuurbaan 34B, 8024 AA Zwolle</span>
+    <span>Conceptontwerp door Strony &amp; Websites</span>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <header><div class="t" id="drawerTitle">Afspraak of offerte</div><button class="x" id="closeDrawer" aria-label="Sluiten">&times;</button></header>
+  <div class="steps" id="steps"><i class="on"></i><i></i><i></i></div>
+  <div class="body" id="drawerBody"></div>
+  <footer id="drawerFoot"></footer>
+</aside>
+
+<script>
+(function(){
+  var packs=[
+    {n:'Interieur',d:'Dieptereiniging van het gehele interieur',p:145},
+    {n:'Exterieur',d:'Handwas, kleien, polijsten en handwax',p:239},
+    {n:'Compleet',d:'Interieur en exterieur samen',p:345},
+    {n:'Ultimate',d:'Compleet plus glascoating',p:939},
+    {n:'Ultimate+',d:'Ultimate plus velgen en remklauwen',p:1250},
+    {n:'Uitdeuken',d:'Uitdeuken zonder spuiten, vanaf',p:150,vanaf:true},
+    {n:'Velgreparatie',d:'Beschadigde velg herstellen, vanaf',p:215,vanaf:true},
+    {n:'Spot repair',d:'Plaatselijk lakherstel, vanaf',p:265,vanaf:true},
+    {n:'Advies',d:'Ik weet het nog niet, graag advies',p:null}
+  ];
+  var vehicles=['Personenauto','SUV / station','Bedrijfswagen','Camper / caravan','Boot'];
+  var state, step;
+  var drawer=document.getElementById('drawer'), overlay=document.getElementById('overlay');
+  var body=document.getElementById('drawerBody'), foot=document.getElementById('drawerFoot');
+  function euro(n){return '€'+n.toLocaleString('nl-NL')}
+  function open(pack){
+    state={pack:pack||null,vehicle:'Personenauto',naam:'',tel:'',mail:'',datum:'',opm:''};
+    step=pack?2:1; render();
+    drawer.classList.add('on'); overlay.classList.add('on'); drawer.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+  }
+  function close(){drawer.classList.remove('on');overlay.classList.remove('on');drawer.setAttribute('aria-hidden','true');document.body.style.overflow=''}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){open(b.getAttribute('data-pack'))})});
+  document.getElementById('closeDrawer').onclick=close; overlay.onclick=close;
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+
+  function sel(){return packs.find(function(p){return p.n===state.pack})}
+  function priceTxt(){var p=sel(); if(!p||p.p===null) return 'Op aanvraag'; return (p.vanaf?'vanaf ':'')+euro(p.p)}
+  function progress(){document.querySelectorAll('#steps i').forEach(function(i,k){i.classList.toggle('on',k<step)})}
+
+  function render(){
+    progress();
+    if(step===1){
+      body.innerHTML='<h3>Wat wilt u laten doen?</h3><p class="hint">Kies een pakket of dienst. Twijfelt u, vraag dan gerust advies.</p>'+
+        packs.map(function(p){return '<button class="choice'+(state.pack===p.n?' sel':'')+'" data-p="'+p.n+'"><b>'+p.n+'<em>'+(p.p===null?'':(p.vanaf?'vanaf ':'')+euro(p.p))+'</em></b><span>'+p.d+'</span></button>'}).join('');
+      foot.innerHTML='<span class="summary">Stap 1 van 3</span><span></span>';
+      body.querySelectorAll('.choice').forEach(function(c){c.onclick=function(){state.pack=c.dataset.p;step=2;render()}});
+    } else if(step===2){
+      body.innerHTML='<h3>Uw voertuig en moment</h3><p class="hint">Gekozen: <b>'+state.pack+'</b> · <button class="linkbtn" id="chg">wijzigen</button></p>'+
+        '<label class="f">Type voertuig</label><div class="chips">'+vehicles.map(function(v){return '<button class="chip'+(state.vehicle===v?' sel':'')+'" data-v="'+v+'">'+v+'</button>'}).join('')+'</div>'+
+        '<label class="f" for="datum">Gewenste datum</label><input class="f" type="date" id="datum" value="'+state.datum+'">'+
+        '<label class="f" for="opm">Opmerking (optioneel)</label><textarea class="f" id="opm" rows="3" placeholder="Bijv. merk en model, of wat u wilt laten herstellen">'+state.opm+'</textarea>';
+      foot.innerHTML='<button class="linkbtn" id="back">Terug</button><button class="btn" id="next">Verder</button>';
+      document.getElementById('chg').onclick=function(){step=1;render()};
+      body.querySelectorAll('.chip').forEach(function(c){c.onclick=function(){state.vehicle=c.dataset.v;body.querySelectorAll('.chip').forEach(function(x){x.classList.remove('sel')});c.classList.add('sel')}});
+      document.getElementById('back').onclick=function(){step=1;render()};
+      document.getElementById('next').onclick=function(){state.datum=document.getElementById('datum').value;state.opm=document.getElementById('opm').value;step=3;render()};
+    } else if(step===3){
+      body.innerHTML='<h3>Uw gegevens</h3><p class="hint">We nemen contact met u op om de afspraak te bevestigen.</p>'+
+        '<label class="f" for="naam">Naam</label><input class="f" id="naam" autocomplete="name" value="'+state.naam+'">'+
+        '<div class="row2"><div><label class="f" for="tel">Telefoon</label><input class="f" id="tel" type="tel" autocomplete="tel" value="'+state.tel+'"></div>'+
+        '<div><label class="f" for="mail">E-mail</label><input class="f" id="mail" type="email" autocomplete="email" value="'+state.mail+'"></div></div>'+
+        '<p class="err" id="err">Vul uw naam en een telefoonnummer of e-mailadres in.</p>';
+      foot.innerHTML='<button class="linkbtn" id="back">Terug</button><div style="display:flex;align-items:center;gap:18px"><span class="summary" style="text-align:right">Indicatie<b style="font-size:20px">'+priceTxt()+'</b></span><button class="btn" id="send">Aanvraag versturen</button></div>';
+      document.getElementById('back').onclick=function(){save3();step=2;render()};
+      document.getElementById('send').onclick=function(){
+        save3();
+        if(!state.naam.trim()||(!state.tel.trim()&&!state.mail.trim())){document.getElementById('err').style.display='block';return}
+        step=4;render();
+      };
+    } else {
+      var d=state.datum?new Date(state.datum+'T12:00:00').toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'}):'In overleg';
+      document.getElementById('steps').style.visibility='hidden';
+      body.innerHTML='<div class="done"><div class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#141619" stroke-width="1.6"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>'+
+        '<h3>Bedankt, '+escapeHtml(state.naam.split(' ')[0])+'. Uw aanvraag is ontvangen.</h3>'+
+        '<p class="hint">We nemen zo snel mogelijk contact met u op om het moment te bevestigen. U ontvangt ook een bevestiging per e-mail.</p>'+
+        '<dl><dt>Behandeling</dt><dd>'+state.pack+'</dd><dt>Voertuig</dt><dd>'+state.vehicle+'</dd><dt>Gewenste datum</dt><dd>'+d+'</dd><dt>Indicatie</dt><dd>'+priceTxt()+'</dd><dt>Referentie</dt><dd>PP-'+Math.floor(1000+Math.random()*9000)+'</dd></dl>'+
+        '<p style="font-size:13.5px;color:#6F7278">Liever direct contact? Bel <a href="tel:0383030235">038 – 30 30 235</a>.</p>'+
+        '<p style="font-size:12.5px;color:#6F7278;margin-top:18px">Dit is een conceptsite: de aanvraag wordt niet echt verzonden.</p></div>';
+      foot.innerHTML='<span></span><button class="btn" id="doneClose">Sluiten</button>';
+      document.getElementById('doneClose').onclick=function(){close();document.getElementById('steps').style.visibility=''};
+      return;
+    }
+    document.getElementById('steps').style.visibility='';
+  }
+  function save3(){state.naam=document.getElementById('naam').value;state.tel=document.getElementById('tel').value;state.mail=document.getElementById('mail').value}
+  function escapeHtml(s){return s.replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+})();
+</script>
+</body>
+</html>
